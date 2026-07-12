@@ -1,0 +1,2 @@
+C:/Users/tomas/aplikace2kamen/android/app/.cxx/RelWithDebInfo/634e2637/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/tomas/aplikace2kamen/android/app/.cxx/RelWithDebInfo/634e2637/x86_64/CMakeFiles/rebuild_cache.dir
